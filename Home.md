@@ -11,6 +11,9 @@ The suite also include a plotting script allowing to conveniently diagnose and c
 ## Table of contents
 
 * [Prerequisites](https://github.com/s-ilic/ECLAIR/wiki/Prerequisites)
+  * [Main code](https://github.com/s-ilic/ECLAIR/wiki/Prerequisites#main-code)
+  * [Main code](https://github.com/s-ilic/ECLAIR/wiki/Prerequisites#main-code)
+  * [Main code](https://github.com/s-ilic/ECLAIR/wiki/Prerequisites#main-code)
 * [Installation](https://github.com/s-ilic/ECLAIR/wiki/Installation)
 * [Usage](https://github.com/s-ilic/ECLAIR/wiki/Usage)
   * MCMC
