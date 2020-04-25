@@ -1,4 +1,4 @@
-### Main code
+## Main code
 
 The ECLAIR suite is written in Python and thus requires a working Python 2 or 3 installation. It also requires a small number of additional Python modules, namely `numpy` (for general-purpose array manipulation), `matplotlib` (for the plotting scripts), and `emcee` (for sampling). All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
 ```
@@ -10,11 +10,29 @@ Optionally, ECLAIR also requires the `h5py` module if you wish to use the HDF5 b
 pip install h5py
 ```
 
-Finally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: ```
+Finally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
+```
 pip install schwimmbad
 ```
 
-### CLASS
+## CLASS Boltzmann code
+
+Currently, the Boltzman code CLASS is the only "theoretical engine" interfaced to ECLAIR. As such, its installation is required to run the ECLAIR suite, and especially the installation of its associated CLASS Python wrapper `classy`. Please refer to the CLASS code [webpage](http://class-code.net) and [GitHub repository](https://github.com/lesgourg/class_public) for detailed installation instructions, altough the following lines should work for most users:
+```
+git clone https://github.com/lesgourg/class_public.git
+cd class_public
+make
+```
+
+Note that users are not limited to using the "vanilla" version of CLASS: **ECLAIR is compatible with any variant or modification based on CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file.
 
 
-### Planck likelihoods
+## Planck likelihoods
+
+The ECLAIR suite comes bundled with a Planck 2015 and 2018 CMB likelihoods modules. However, their usage requires first the installation of the latest official Planck likelihood code ([direct download link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Code-v3.0_R3.01.tar.gz)). Please refer to the Readme file enclosed within it for detailed installation instructions. **After a successful installation, the associated Python wrapper should be callable by your Python installation**, i.e. the following command:
+```
+python -c "import clik"
+```
+should not yield any error.
+
+Secondly, using those likelihoods also requires downloading the corresponding baseline 2015 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and 2018 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck CMB data release, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). You will also need to create two environment variables (adding them e.g. to your `.bashrc` file) named `PLANCK_2015_DATA` or/and `PLANCK_2018_DATA`, pointing respectively to the 2015 and 2018 release data folders (which contain the `low_l`, `hi_l`, etc, subfolders).
