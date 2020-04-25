@@ -1,6 +1,6 @@
 ## Usage
 
-### MCMC
+### Monte Carlo Markov chains
 
 To start a Monte Carlo Markov chain, ECLAIR only requires the user to prepare an `.ini` file with all the required settings, and then use the command (while in the ECLAIR folder):
 ```
