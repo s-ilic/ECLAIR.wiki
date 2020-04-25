@@ -13,7 +13,7 @@ python ECLAIR_mcmc.py inputs/example_short.ini
 ```
 which will run 10 steps of a 10-walker chain on the Hubble parameter today (`H0`) and the physical density of cold dark matter (`omega_cdm`), using BAO data as constraints.
 
-### Maximizer
+### Likelihood maximizer
 
 The ECLAIR suite contains a maximizer which uses a novel technique combining affine-invariant ensemble sampling with simulated annealing. The method works in the following way: the code runs an  MCMC chain with affine-invariant ensemble sampling for a number `n` of steps, with an initial MCMC temperature (by definition, a factor by which the log posterior is divided) set to 1. It then divides this temperature by a factor `f` (> 1), and resumes the chain for another `n` steps. It repeats this pattern for a number `N` of iterations. The combination of this simulated annealing (slowly "cooling" the chain) with the presence of many "walkers" in the ensemble sampling technique allows the code to converge more reliably towards the global maximum of the posterior.
 
