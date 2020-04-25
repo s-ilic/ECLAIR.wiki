@@ -16,6 +16,6 @@ The suite also include a plotting script allowing to conveniently diagnose and c
   * [Planck likelihoods](https://github.com/s-ilic/ECLAIR/wiki/Prerequisites#planck-likelihoods)
 * [Installation](https://github.com/s-ilic/ECLAIR/wiki/Installation)
 * [Usage](https://github.com/s-ilic/ECLAIR/wiki/Usage)
-  * MCMC
-  * Likelihood maximizer
-  * Plotting scripts
+  * [Monte Carlo Markov chains](https://github.com/s-ilic/ECLAIR/wiki/Usage#monte-carlo-markov-chains)
+  * [Likelihood maximizer](https://github.com/s-ilic/ECLAIR/wiki/Usage#likelihood-maximizer)
+* [Chain diagnostics and plotting results](https://github.com/s-ilic/ECLAIR/wiki/Chain-diagnostics-and-plotting-results)
