@@ -21,4 +21,4 @@ Running a maximization is very simple and uses the exact same type of `.ini` fil
 ```
 python ECLAIR_maximizer.py /path/to/input_file.ini N n f
 ```
-where `N`, `n` and `f` are the aforementioned quantities, to be chosen by the user. Large values of `N` and `n` combined with `f` value close to (but different than) 1 yield better results, though a compromise often need to be found in order to reach an estimate of the maximum likelihood in a reasonable amount of time.
+where `N`, `n` and `f` are the aforementioned quantities, to be chosen by the user. Large values of `N` and `n` combined with `f` value close to (but different than) 1 yield better results, though a compromise often needs to be found in order to reach an estimate of the maximum likelihood in a reasonable amount of time.
