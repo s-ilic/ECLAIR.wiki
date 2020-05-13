@@ -26,8 +26,9 @@ make
 
 Note that users are not limited to using the "vanilla" version of CLASS: **ECLAIR is compatible with any variant or modification based on CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file.
 
+## Likelihood-related prerequisites
 
-## Planck likelihoods
+### Planck likelihoods
 
 The ECLAIR suite comes bundled with a Planck 2015 and 2018 CMB likelihoods modules. However, their usage requires first the installation of the latest official Planck likelihood code ([direct download link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Code-v3.0_R3.01.tar.gz)). Please refer to the Readme file enclosed within it for detailed installation instructions. **After a successful installation, the associated Python wrapper should be callable by your Python installation**, i.e. the following command:
 ```
