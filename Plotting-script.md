@@ -3,7 +3,7 @@ The ECLAIR suite includes a script, `ECLAIR_plots.py`, for plotting results from
 python ECLAIR_plots.py -h
 ```
 
-### Script options
+## Script options
 
 We detail in the following all options of the script.
 
@@ -54,7 +54,7 @@ This option allows the user to perform some "thinning" in the chain, i.e. to eve
 
 The two last options are...
 
-### Compatibility with getdist
+## Compatibility with getdist
 
 ```
   -og, --output-getdist
