@@ -18,4 +18,4 @@ The suite also include a plotting script allowing to conveniently diagnose and c
 * [Usage](https://github.com/s-ilic/ECLAIR/wiki/Usage)
   * [Monte Carlo Markov chains](https://github.com/s-ilic/ECLAIR/wiki/Usage#monte-carlo-markov-chains)
   * [Likelihood maximizer](https://github.com/s-ilic/ECLAIR/wiki/Usage#likelihood-maximizer)
-* [Chain diagnostics and plotting results](https://github.com/s-ilic/ECLAIR/wiki/Chain-diagnostics-and-plotting-results)
+* [Plotting script](https://github.com/s-ilic/ECLAIR/wiki/Plotting-script)
