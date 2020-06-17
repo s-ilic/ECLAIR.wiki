@@ -2,12 +2,9 @@ The ECLAIR suite includes a script, `ECLAIR_plots.py`, for plotting results from
 ```
 python ECLAIR_plots.py -h
 ```
-
-## Script options
-
 We detail in the following all options of the script.
 
-#
+## Script options
 
 ```
   -c DIR, --copy DIR  Make a temporary copy of the chain in PATH before analyzing.
@@ -48,15 +45,11 @@ This option allows the user to perform some "thinning" in the chain, i.e. to eve
   -w N, --thin-walk N   Thin the walkers so as to keep only every int(N)th walker.
                         > Default: 1 (no walker thinning)
 ```
+The user also has the possibility to thin the number of walkers in the chains. This is generally not recommended for computing the final results from the MCMC (marginalized posteriors, credibility intervals, etc.) as the ensemble sampling method is designed to benefit from having as many walkers as possible. This option is included for the practical purpose of plotting diagnostics interactively, where a very large number of walkers can lead to very slow performance on the user's computer.
 
+#
 
+The two last options (`-og/--output-getdist` and `-p/--plots`) are described in their own dedicated pages:
 
-The two last options are...
-
-## Compatibility with getdist
-
-```
-  -og, --output-getdist
-                        Outputs a getdist-formatted version of the chains with
-                        same root file names.
-```
+* [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-getdist)
+* [Plotting diagnostics](https://github.com/s-ilic/ECLAIR/wiki/Plotting-diagnostics)
