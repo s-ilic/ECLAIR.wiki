@@ -51,5 +51,5 @@ The user also has the possibility to thin the number of walkers in the chains. T
 
 The two last options (`-og/--output-getdist` and `-p/--plots`) are described in their own dedicated pages:
 
-* [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-getdist)
+* [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-%60getdist%60)
 * [Plotting diagnostics](https://github.com/s-ilic/ECLAIR/wiki/Plotting-diagnostics)
