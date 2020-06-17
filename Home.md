@@ -19,3 +19,6 @@ The suite also include a plotting script allowing to conveniently diagnose and c
   * [Monte Carlo Markov chains](https://github.com/s-ilic/ECLAIR/wiki/Usage#monte-carlo-markov-chains)
   * [Likelihood maximizer](https://github.com/s-ilic/ECLAIR/wiki/Usage#likelihood-maximizer)
 * [Plotting script](https://github.com/s-ilic/ECLAIR/wiki/Plotting-script)
+  * [Basic script options](https://github.com/s-ilic/ECLAIR/wiki/Plotting-script#basic-script-options)
+  * [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-getdist)
+  * [Plotting diagnostics](https://github.com/s-ilic/ECLAIR/wiki/Plotting-diagnostics)
