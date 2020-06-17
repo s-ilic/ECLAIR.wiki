@@ -4,7 +4,7 @@ python ECLAIR_plots.py -h
 ```
 We detail in the following all options of the script.
 
-## Script options
+## Basic script options
 
 ```
   -c DIR, --copy DIR  Make a temporary copy of the chain in PATH before analyzing.
