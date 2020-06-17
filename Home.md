@@ -20,5 +20,5 @@ The suite also include a plotting script allowing to conveniently diagnose and c
   * [Likelihood maximizer](https://github.com/s-ilic/ECLAIR/wiki/Usage#likelihood-maximizer)
 * [Plotting script](https://github.com/s-ilic/ECLAIR/wiki/Plotting-script)
   * [Basic script options](https://github.com/s-ilic/ECLAIR/wiki/Plotting-script#basic-script-options)
-  * [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-getdist)
+  * [Compatibility with `getdist`](https://github.com/s-ilic/ECLAIR/wiki/Compatibility-with-%60getdist%60)
   * [Plotting diagnostics](https://github.com/s-ilic/ECLAIR/wiki/Plotting-diagnostics)
