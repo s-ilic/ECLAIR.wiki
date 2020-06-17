@@ -7,10 +7,9 @@ We detail in the following all options of the script.
 ## Basic script options
 
 ```
-  -c DIR, --copy DIR  Make a temporary copy of the chain in PATH before analyzing.
-                        > Default DIR: current directory.
+  -c DIR, --copy DIR  Make a temporary copy of the chain in PATH before analyzing.                        
 ```
-Using the HDF5 file type as output for MCMC can lead to issue if one tries to open the HDF5 chain while ECLAIR is performing I/O operations on it. One way to circumvent this issue is to create a temporary copy of the HDF5 file before opening it, which is the purpose of this options. The user can optionally provide a path to a directory DIR where the copy will be made, otherwise the current directory is used.
+Using the HDF5 file type as output for MCMC can lead to issue if one tries to open the HDF5 chain while ECLAIR is performing I/O operations on it. One way to circumvent this issue is to create a temporary copy of the HDF5 file before opening it, which is the purpose of this options. The user has to provide a path to a directory DIR where the copy will be made (to use the current directory, one would write `-c .`).
 
 #
 
