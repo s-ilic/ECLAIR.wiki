@@ -37,3 +37,14 @@ python -c "import clik"
 should not yield any error.
 
 Secondly, using those likelihoods also requires downloading the corresponding baseline 2015 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and 2018 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck CMB data release, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). You will also need to create two environment variables (adding them e.g. to your `.bashrc` file) named `PLANCK_2015_DATA` or/and `PLANCK_2018_DATA`, pointing respectively to the 2015 and 2018 release data folders (which contain the `low_l`, `hi_l`, etc, subfolders).
+
+### JLA likelihood
+
+While the JLA likelihood (from Betoule et al. 2014) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use the JLA likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+```
+wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz
+tar -xf jla_likelihood_v6.tgz
+cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/JLA/.
+cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/JLA/.
+rm -rf jla_likelihood_v6
+```
