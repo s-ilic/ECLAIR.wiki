@@ -40,7 +40,7 @@ Secondly, using those likelihoods also requires downloading the corresponding ba
 
 ### ACTPol likelihood
 
-The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package, which also download the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal:
+The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package `pyactlike`, which also contains the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal:
 ```
 git clone https://github.com/ACTCollaboration/pyactlike
 cd pyactlike
