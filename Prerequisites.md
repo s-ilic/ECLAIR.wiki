@@ -57,7 +57,7 @@ wget http://bicepkeck.org/BK15_datarelease/BK15_cosmomc.tgz
 tar -xf BK15_cosmomc.tgz
 cp -r BK15_cosmomc/data/BK15 likelihoods/BK15/data
 rm -rf BK15_cosmomc BK15_cosmomc.tgz
-
+```
 
 ### JLA likelihood
 
