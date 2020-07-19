@@ -2,17 +2,17 @@
 
 The ECLAIR suite is written in Python and thus requires a working Python 2 or 3 installation. It also requires a small number of additional Python modules, namely `numpy` (for general-purpose array manipulation), `matplotlib` (for the plotting scripts), and `emcee` (for sampling). All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
 ```
-pip install numpy matplotlib emcee
+pip install numpy matplotlib emcee --user
 ```
 
 Optionally, ECLAIR also requires the `h5py` module if you wish to use the HDF5 binary data file format for MCMC outputs, although plain text outputs are also available. To install it, use:
 ```
-pip install h5py
+pip install h5py --user
 ```
 
 Finally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
 ```
-pip install schwimmbad
+pip install schwimmbad --user
 ```
 
 ## CLASS Boltzmann code
@@ -61,11 +61,12 @@ rm -rf BK15_cosmomc BK15_cosmomc.tgz
 
 ### JLA likelihood
 
-While the JLA likelihood (from Betoule et al. 2014) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+While the JLA likelihood (from Betoule et al. 2014) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. The JLA likelihood also requires the installation of the `numexpr` Python package for speeding up heavy matrix calculations. All of this can be done via the following set of commands, to be typed in the main ECLAIR folder:
 ```
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz
 tar -xf jla_likelihood_v6.tgz
 cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/JLA/.
 cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/JLA/.
 rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz
+pip install numexpr --user
 ```
