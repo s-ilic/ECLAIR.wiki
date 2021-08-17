@@ -70,3 +70,11 @@ cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/JLA/.
 rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz
 pip install numexpr --user
 ```
+
+### Pantheon likelihood
+
+While the Pantheon likelihood (from Scolnic et al. 2018) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+```
+wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/Pantheon/lcparam_full_long.txt
+wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/Pantheon/sys_full_long.txt
+```
