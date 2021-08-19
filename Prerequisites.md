@@ -77,4 +77,6 @@ While the Pantheon likelihood (from Scolnic et al. 2018) is implemented in ECLAI
 ```
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/Pantheon/lcparam_full_long.txt
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/Pantheon/sys_full_long.txt
+sed -i -e 's/biascor//g' likelihoods/Pantheon/lcparam_full_long.txt
 ```
+Note that the last line aims at correcting a slight mistake in the main Pantheon data file (removes one too many column titles).
