@@ -19,7 +19,7 @@ which will creates the three files `ROOT_gdist.txt`, `ROOT_gdist.ranges`, `ROOT_
 from getdist.mcsamples import loadMCSamples
 from getdist.plots import getPlotter
 
-MC = loadMCSamples('/path/to/chain/ROOT_gdist')
+MC = loadMCSamples('/path/to/chain/ROOT_gdist') # needs to be either the absolute path, or the relative one but starting with "./"
 
 g = getPlotter()
 g.triangle_plot(MC)
