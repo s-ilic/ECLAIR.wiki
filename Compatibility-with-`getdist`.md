@@ -12,7 +12,7 @@ pip install getdist
 
 Here is a minimal example for producing a triangle plot of all parameters of a chain. First run in your terminal:
 ```
-python ECLAIR_plots.py /path/to/chain/ROOT.txt
+python ECLAIR_plots.py /path/to/chain/ROOT.txt -og
 ```
 which will creates the three files `ROOT_gdist.txt`, `ROOT_gdist.ranges`, `ROOT_gdist.paramnames`. Then, create and run the following short Python script:
 ```
