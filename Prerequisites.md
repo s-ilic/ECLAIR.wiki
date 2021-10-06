@@ -51,13 +51,24 @@ rm -rf pyactlike
 
 ### Keck array/BICEP2 likelihood
 
-While the Keck array/BICEP2 (BK15) likelihood is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+While the Keck array/BICEP likelihood are implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+
+#### For BK15
 ```
 wget http://bicepkeck.org/BK15_datarelease/BK15_cosmomc.tgz
 tar -xf BK15_cosmomc.tgz
 cp -r BK15_cosmomc/data/BK15 likelihoods/BK15/data
 rm -rf BK15_cosmomc BK15_cosmomc.tgz
 ```
+#### For BK18
+```
+wget http://bicepkeck.org/BK18_datarelease/BK18_cosmomc.tgz
+tar -xf BK18_cosmomc.tgz
+cp -r BK18_cosmomc/data/BK18lf_dust likelihoods/BK18/data
+cp -r BK18_cosmomc/data/BK18lf_dust_incEE likelihoods/BK18_incEE/data
+rm -rf BK18_cosmomc BK18_cosmomc.tgz
+```
+
 
 ### JLA likelihood
 
