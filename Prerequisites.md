@@ -65,7 +65,6 @@ rm -rf BK15_cosmomc BK15_cosmomc.tgz
 wget http://bicepkeck.org/BK18_datarelease/BK18_cosmomc.tgz
 tar -xf BK18_cosmomc.tgz
 cp -r BK18_cosmomc/data/BK18lf_dust likelihoods/BK18/data
-cp -r BK18_cosmomc/data/BK18lf_dust_incEE likelihoods/BK18_incEE/data
 rm -rf BK18_cosmomc BK18_cosmomc.tgz
 ```
 
