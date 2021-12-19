@@ -76,14 +76,19 @@ cp -r BK18_cosmomc/data/BK18lf_dust likelihoods/BK18/data
 rm -rf BK18_cosmomc BK18_cosmomc.tgz
 ```
 
+### SPT3G likelihood
+
+While the SPT3G likelihood code is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+```
+wget https://pole.uchicago.edu/public/data/dutcher21/SPT3G_2018_EETE_likelihood.tar.gz
+tar -xf SPT3G_2018_EETE_likelihood.tar.gz
+mv SPT3G_2018_EETE_likelihood/data/SPT3G_Y1_EETE likelihoods/SPT3G_2020/data
+rm -rf SPT3G_2018_EETE_likelihood SPT3G_2018_EETE_likelihood.tar.gz 
+```
 
 ### JLA likelihood
 
-Using the JLA likelihood (from Betoule et al. 2014) requires the additional installation of the `numexpr` python package, which can be done by typing in a terminal:
-```
-pip install numexpr --user
-```
-While the JLA likelihood code is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. The JLA likelihood also requires the installation of the `numexpr` Python package for speeding up heavy matrix calculations. All of this can be done via the following set of commands, to be typed in the main ECLAIR folder:
+While the JLA likelihood code (from Betoule et al. 2014) is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. The JLA likelihood also requires the installation of the `numexpr` Python package for speeding up heavy matrix calculations. All of this can be done via the following set of commands, to be typed in the main ECLAIR folder:
 ```
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz
 tar -xf jla_likelihood_v6.tgz
