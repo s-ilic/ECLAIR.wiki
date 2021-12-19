@@ -44,7 +44,7 @@ Secondly, using those likelihoods also requires downloading the corresponding ba
 
 ### ACTPol likelihood
 
-The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package `pyactlike`, which also contains the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal:
+The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package `pyactlike`, which also contains the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal anywhere on your machine:
 ```
 git clone https://github.com/ACTCollaboration/pyactlike
 cd pyactlike
@@ -55,7 +55,11 @@ rm -rf pyactlike
 
 ### Keck array/BICEP2 likelihood
 
-While the Keck array/BICEP likelihood are implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+Using the Keck array/BICEP likelihoods requires the additional installation of the `pandas` python package, which can be done by typing in a terminal:
+```
+pip install pandas --user
+```
+While the Keck array/BICEP likelihood codes are included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
 
 #### For BK15
 ```
@@ -75,7 +79,11 @@ rm -rf BK18_cosmomc BK18_cosmomc.tgz
 
 ### JLA likelihood
 
-While the JLA likelihood (from Betoule et al. 2014) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. The JLA likelihood also requires the installation of the `numexpr` Python package for speeding up heavy matrix calculations. All of this can be done via the following set of commands, to be typed in the main ECLAIR folder:
+Using the JLA likelihood (from Betoule et al. 2014) requires the additional installation of the `numexpr` python package, which can be done by typing in a terminal:
+```
+pip install numexpr --user
+```
+While the JLA likelihood code is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. The JLA likelihood also requires the installation of the `numexpr` Python package for speeding up heavy matrix calculations. All of this can be done via the following set of commands, to be typed in the main ECLAIR folder:
 ```
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz
 tar -xf jla_likelihood_v6.tgz
@@ -87,7 +95,7 @@ pip install numexpr --user
 
 ### Pantheon likelihood
 
-While the Pantheon likelihood (from Scolnic et al. 2018) is implemented in ECLAIR, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+While the Pantheon likelihood code (from Scolnic et al. 2018) is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use this likelihood, those data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
 ```
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/Pantheon/lcparam_full_long.txt
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/Pantheon/sys_full_long.txt
