@@ -78,7 +78,7 @@ rm -rf BK18_cosmomc BK18_cosmomc.tgz
 
 ### SPT3G likelihood
 
-While the SPT3G likelihood code is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+While the SPT3G likelihood code (from Dutcher et al. 2021) is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
 ```
 wget https://pole.uchicago.edu/public/data/dutcher21/SPT3G_2018_EETE_likelihood.tar.gz
 tar -xf SPT3G_2018_EETE_likelihood.tar.gz
