@@ -4,17 +4,12 @@ The ECLAIR suite is written in Python and thus requires a working Python 2 or 3 
 ```
 git clone https://github.com/s-ilic/ECLAIR.git
 ```
-It also requires a small number of additional Python modules, namely `numpy` (for general-purpose array manipulation), `scipy` (for some specific calculations), `matplotlib` (for the plotting scripts), and `emcee` (for MCMC sampling). All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
+It also requires a small number of additional Python modules, namely `numpy` (for general-purpose array manipulation), `scipy` (for some specific calculations), `matplotlib` (for the plotting scripts), and `emcee` and/or `zeus` (for MCMC sampling). All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
 ```
-pip install numpy matplotlib emcee --user
-```
-
-Optionally, ECLAIR also requires the `h5py` module if you wish to use the HDF5 binary data file format for MCMC outputs, although plain text outputs are also available. To install it, use:
-```
-pip install h5py --user
+pip install numpy matplotlib emcee zeus-mcmc --user
 ```
 
-Finally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
+Optionally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
 ```
 pip install schwimmbad --user
 ```
@@ -46,7 +41,7 @@ Secondly, using those likelihoods also requires downloading the corresponding ba
 
 The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package `pyactlike`, which also contains the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal anywhere on your machine:
 ```
-git clone https://github.com/ACTCollaboration/pyactlike
+git clone https://github.com/ACTCollaboration/pyactlike.git
 cd pyactlike
 pip install . --user
 cd ..
