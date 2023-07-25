@@ -6,9 +6,10 @@ To start a Monte Carlo Markov chain, ECLAIR only requires the user to prepare an
 ```
 python ECLAIR_mcmc.py /path/to/input_file.ini
 ```
-The `inputs` folder contains an extensively commented `.ini` file, `template.ini`, detailing all the capabilities and possible settings of ECLAIR. Users are advised to make a copy of this file before starting to modify it. A short example `.ini` file stripped of comments, `example_short.ini`, is also provided for users wanting to quickly try out the code. One can run it with the commands (while in the ECLAIR folder):
+The `inputs` folder contains an extensively commented `.ini` file, `template.ini`, detailing all the capabilities and possible settings of ECLAIR. Users are strongly advised to keep this file pristine and use copies of it as a basis for their runs. Additionally, a second reference file named `params_reference.ini` is provided, containing easy-to-copy/paste parameter presets for many models and likelihoods.
+
+A short example `.ini` file stripped of comments, `example_short.ini`, is also provided for users wanting to quickly try out the code. One can run it with the commands (while in the ECLAIR folder):
 ```
-mkdir outputs
 python ECLAIR_mcmc.py inputs/example_short.ini
 ```
 which will run 10 steps of a 10-walker chain on the Hubble parameter today (`H0`) and the physical density of cold dark matter (`omega_cdm`), using BAO data as constraints.
