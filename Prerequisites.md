@@ -9,9 +9,9 @@ It also requires a small number of additional Python modules, namely `numpy` (fo
 pip install numpy scipy matplotlib emcee zeus-mcmc --user
 ```
 
-Optionally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
+Optionally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `mpi4py` and `schwimmbad` module with: 
 ```
-pip install schwimmbad --user
+pip install mpi4py schwimmbad --user
 ```
 
 ## CLASS Boltzmann code
