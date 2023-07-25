@@ -1,12 +1,12 @@
 ## Main code
 
-The ECLAIR suite is written in Python and thus requires a working Python 2 or 3 installation. Installation the suite simply requires cloning the present git repository:
+The ECLAIR suite is written in Python and thus requires a working Python 3 installation. Installing the suite simply requires to clone the present git repository:
 ```
 git clone https://github.com/s-ilic/ECLAIR.git
 ```
 It also requires a small number of additional Python modules, namely `numpy` (for general-purpose array manipulation), `scipy` (for some specific calculations), `matplotlib` (for the plotting scripts), and `emcee` and/or `zeus` (for MCMC sampling). All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
 ```
-pip install numpy matplotlib emcee zeus-mcmc --user
+pip install numpy scipy matplotlib emcee zeus-mcmc --user
 ```
 
 Optionally, if you wish to parallelize ECLAIR runs via MPI, you also need to install the `schwimmbad` module with: 
