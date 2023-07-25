@@ -6,7 +6,7 @@ The resulting folder should contain:
   * a `likelihoods` folder containing a number of sub-folders, each corresponding to a single dataset/likelihood in the form of a Python module;
   * an `inputs` folder containing
     * a detailed `template.ini` configuration file with many comments,
-    * a `params_reference.ini` configuration file containings parameter presets for many models and likelihoods,
+    * a `params_reference.ini` configuration file containing parameter presets for many models and likelihoods,
     * a simple example file `example_short.ini` (see Usage section);
   * an empty `outputs` folder;
   * `ECLAIR_mcmc.py`, the main script for running Monte Carlo Markov chains;
