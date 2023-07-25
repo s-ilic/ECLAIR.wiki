@@ -6,7 +6,7 @@ The ECLAIR suite of codes is meant to be used as a general inference tool, allow
 
 The ECLAIR suite also contains a robust maximizer aimed at finding the point in parameter space corresponding to the best likelihood of any considered model, using a novel technique which combines affine-invariant ensemble sampling with [simulated annealing](https://en.wikipedia.org/wiki/Simulated_annealing) to converge reliably towards the global maximum of the posterior.
 
-The suite also include a plotting script allowing to conveniently diagnose and check the convergence of a chain. The script also interfaces very easily to the popular `getdist` package, allowing to produce summary statistics (marginalized posterior distribution, credibility intervals, etc.) on the MCMC parameters of interest.
+The suite also include a plotting script allowing to conveniently diagnose and check the convergence of a chain. The script also interfaces very easily to the popular [`getdist`](https://getdist.readthedocs.io/en/latest/) package, allowing to produce summary statistics (marginalized posterior distribution, credibility intervals, etc.) on the MCMC parameters of interest.
 
 ## Table of contents
 
