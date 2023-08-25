@@ -72,7 +72,16 @@ Requires the installation of the latest official Planck likelihood code ([direct
 
 *Datasets*:
 
-Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders (which contain the `low_l`, `hi_l`, etc, subfolders).
+Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders (which should contain the `low_l`, `hi_l`, etc, subfolders).
+
+#### "CMB.Planck.PR4"
+
+*Python modules*:
+- `astropy`, can be installed via `pip install astropy`
+
+*Datasets*:
+
+Requires downloading the PR4 Planck datasets, all available at **TO BE ADDED vor v4.2**. **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder (which should contain the `hillipop/data`, `lollipop/data`, etc, folders).
 
 #### "CMB.ACT.ACTPol_DR4"
 
