@@ -46,8 +46,8 @@ Note that **ECLAIR is compatible with any variant or modified version of CLASS**
 # Commands to be typed in the main ECLAIR folder:
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz   # download compressed dataset
 tar -xf jla_likelihood_v6.tgz                                         # untar archive
-cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/JLA/.       # copy relevant files
-cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/JLA/.
+cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/BG/SN/JLA/.       # copy relevant files
+cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/BG/SN/JLA/.
 rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz                        # cleanup
 ```
 
@@ -56,15 +56,15 @@ rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz                        # cleanup
 *Datasets*:
 ```
 # Commands to be typed in the main ECLAIR folder:
-wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/Pantheon/lcparam_full_long.txt
-wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/Pantheon/sys_full_long.txt
-sed -i -e 's/biascor//g' likelihoods/Pantheon/lcparam_full_long.txt
+wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/BG/SN/Pantheon/lcparam_full_long.txt
+wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/BG/SN/Pantheon/sys_full_long.txt
+sed -i -e 's/biascor//g' likelihoods/BG/SN/Pantheon/lcparam_full_long.txt
 # Note that the last line aims at correcting a slight mistake in the main Pantheon data file (removes one unnecessary column titles).
 ```
 
 ### 2) Cosmic microwave background measurements
 
-#### "BG.CMB.Planck.PR2" and "BG.CMB.Planck.PR3" 
+#### "CMB.Planck.PR2" and "CMB.Planck.PR3" 
 
 *Python modules*:
 
@@ -74,47 +74,46 @@ Requires the installation of the latest official Planck likelihood code ([direct
 
 Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders (which contain the `low_l`, `hi_l`, etc, subfolders).
 
-#### ACTPol likelihood
+#### "CMB.ACT.ACTPol_DR4"
 
-The use of the ACTPol lite DR4 (from Aiola et al. 2020 and Choi et al. 2020) requires the installation of the dedicated python likelihood package `pyactlike`, which also contains the ACTPol data files. This can be done via the following set of commands, to be typed in a terminal anywhere on your machine:
+*Python modules*:
+- `pyactlike`, can be install via:
 ```
+# Commands to be typed in a terminal anywhere on your machine:
 git clone https://github.com/ACTCollaboration/pyactlike.git
 cd pyactlike
 pip install . --user
 cd ..
-rm -rf pyactlike
+rm -rf pyactlike      # cleanup
 ```
 
-### Keck array/BICEP2 likelihood
+#### "CMB.BK.BK15" and "CMB.BK.BK18" 
 
-Using the Keck array/BICEP likelihoods requires the additional installation of the `pandas` python package, which can be done by typing in a terminal:
-```
-pip install pandas --user
-```
-While the Keck array/BICEP likelihood codes are included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+*Python modules*:
+- `pandas`, can be installed via `pip install pandas`
 
-#### For BK15
+*Datasets*:
 ```
+# Commands to be typed in the main ECLAIR folder:
+# For BK15
 wget http://bicepkeck.org/BK15_datarelease/BK15_cosmomc.tgz
 tar -xf BK15_cosmomc.tgz
-cp -r BK15_cosmomc/data/BK15 likelihoods/BK15/data
+cp -r BK15_cosmomc/data/BK15 likelihoods/CMB/BK/BK15/data
 rm -rf BK15_cosmomc BK15_cosmomc.tgz
-```
-#### For BK18
-```
+# For BK18
 wget http://bicepkeck.org/BK18_datarelease/BK18_cosmomc.tgz
 tar -xf BK18_cosmomc.tgz
-cp -r BK18_cosmomc/data/BK18lf_dust likelihoods/BK18/data
+cp -r BK18_cosmomc/data/BK18lf_dust likelihoods/CMB/BK/BK18/data
 rm -rf BK18_cosmomc BK18_cosmomc.tgz
 ```
 
-### SPT3G likelihood
+#### "CMB.SPT.SPT3G_2020"
 
-While the SPT3G likelihood code (from Dutcher et al. 2021) is included in the ECLAIR repository, the associated data files are not present on the ECLAIR github repository due to their relatively large size. In order to use those likelihoods, the data files need to be downloaded separately and placed in the corresponding ECLAIR likelihood folder. This can be done via the following set of commands, to be typed in the main ECLAIR folder:
+*Datasets*:
 ```
+# Commands to be typed in the main ECLAIR folder:
 wget https://pole.uchicago.edu/public/data/dutcher21/SPT3G_2018_EETE_likelihood.tar.gz
 tar -xf SPT3G_2018_EETE_likelihood.tar.gz
-mv SPT3G_2018_EETE_likelihood/data/SPT3G_Y1_EETE likelihoods/SPT3G_2020/data
+mv SPT3G_2018_EETE_likelihood/data/SPT3G_Y1_EETE likelihoods/CMB/SPT/SPT3G_2020/data
 rm -rf SPT3G_2018_EETE_likelihood SPT3G_2018_EETE_likelihood.tar.gz 
 ```
-
