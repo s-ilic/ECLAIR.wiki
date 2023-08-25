@@ -46,7 +46,7 @@ Note that **ECLAIR is compatible with any variant or modified version of CLASS**
 # Commands to be typed in the main ECLAIR folder:
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz   # download compressed dataset
 tar -xf jla_likelihood_v6.tgz                                         # untar archive
-cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/JLA/.       # copy relevant files to ECLAIR likelihood folder
+cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/JLA/.       # copy relevant files
 cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/JLA/.
 rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz                        # cleanup
 ```
