@@ -1,10 +1,6 @@
 ## Main code
 
-The ECLAIR suite is written in Python and thus requires a working Python 3 installation. Installing the suite simply requires to clone the present git repository:
-```
-git clone https://github.com/s-ilic/ECLAIR.git
-```
-The code also requires a small number of additional Python modules, namely:
+The ECLAIR suite is written in Python and thus requires a working Python 3 installation. The code also requires a small number of additional Python modules, namely:
 - `numpy` (for general-purpose array manipulation)
 - `scipy` (for some specific calculations)
 - `matplotlib` (for the plotting scripts)
