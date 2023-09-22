@@ -97,6 +97,7 @@ $ tree -L 2 $PLANCK_PR4_DATA
     ├── clcov_lolEB_NPIPE.fits
     ├── cl_lolEB_NPIPE.dat
     └── fiducial_lolEB_planck2018_tensor_lensedCls.dat
+```
 
 #### "CMB.ACT.ACTPol_DR4"
 
