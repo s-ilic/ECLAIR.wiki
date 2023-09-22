@@ -8,25 +8,25 @@ The ECLAIR suite is written in Python and thus requires a working Python 3 insta
 - `emcee` and/or `zeus` (for MCMC sampling)
 
 All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
-```
+```bash
 pip install numpy scipy matplotlib getdist emcee zeus-mcmc
 ```
 
 Optionally, if you wish to **parallelize ECLAIR runs via MPI**, you also need to install the `mpi4py` and `schwimmbad` modules, which can be done with: 
-```
+```bash
 pip install mpi4py schwimmbad
 ```
 
 ## CLASS Boltzmann code
 
 Currently, the Boltzman code CLASS is the only "theoretical engine" interfaced to ECLAIR. As such, its installation is required to run the ECLAIR suite, and especially the installation of its associated CLASS Python wrapper `classy`. Please refer to the CLASS code [webpage](http://class-code.net) and [GitHub repository](https://github.com/lesgourg/class_public) for detailed installation instructions, although the following lines should work for most users:
-```
+```bash
 git clone https://github.com/lesgourg/class_public.git
 cd class_public
 make
 ```
 
-Note that **ECLAIR is compatible with any variant or modified version of CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file (Tip: you can modify the name of the CLASS Python wrapper by editing its setup.py file before compiling).
+Note that **ECLAIR is compatible with any variant or modified version of CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file (Tip: you can modify the name of the CLASS Python wrapper by editing the `python/setup.py` file in the CLASS folder before compiling it).
 
 ## Likelihood-related prerequisites
 
@@ -38,11 +38,11 @@ Note that **ECLAIR is compatible with any variant or modified version of CLASS**
 - `numexpr`, can be installed via `pip install numexpr`
 
 *Datasets*:
-```
+```bash
 # Commands to be typed in the main ECLAIR folder:
 wget http://supernovae.in2p3.fr/sdss_snls_jla/jla_likelihood_v6.tgz   # download compressed dataset
 tar -xf jla_likelihood_v6.tgz                                         # untar archive
-cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/BG/SN/JLA/.       # copy relevant files
+cp jla_likelihood_v6/data/jla_*_covmatrix.dat likelihoods/BG/SN/JLA/. # copy relevant files
 cp jla_likelihood_v6/data/jla_lcparams.txt likelihoods/BG/SN/JLA/.
 rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz                        # cleanup
 ```
@@ -50,7 +50,7 @@ rm -rf jla_likelihood_v6 jla_likelihood_v6.tgz                        # cleanup
 #### "BG.SN.Pantheon"
 
 *Datasets*:
-```
+```bash
 # Commands to be typed in the main ECLAIR folder:
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/lcparam_full_long.txt -O likelihoods/BG/SN/Pantheon/lcparam_full_long.txt
 wget https://raw.githubusercontent.com/dscolnic/Pantheon/master/sys_full_long.txt -O likelihoods/BG/SN/Pantheon/sys_full_long.txt
@@ -68,7 +68,16 @@ Requires the installation of the latest official Planck likelihood code ([direct
 
 *Datasets*:
 
-Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders (which should contain the `low_l`, `hi_l`, etc, subfolders).
+Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders. Those folders should have the following structure:
+```bash
+$ tree -L 1 $PLANCK_PR2_DATA # or tree -L 1 $PLANCK_PR3_DATA
+/path/to/some/folder
+├── hi_l
+├── lensing
+└── low_l
+```
+
+ (which should contain the `low_l`, `hi_l`, etc, subfolders).
 
 #### "CMB.Planck.PR4"
 
@@ -77,13 +86,23 @@ Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/prod
 
 *Datasets*:
 
-Requires downloading the PR4 Planck datasets, all available at [the following link](https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/) (get the files ending in `v4.2`). **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder (which should contain the `hillipop/data`, `lollipop/data`, etc, folders).
+Requires downloading the PR4 Planck datasets, all available at [the following link](https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/) (get the files ending in `v4.2`). **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder. This folder should have the following structure:
+```bash
+$ tree -L 2 $PLANCK_PR4_DATA
+/path/to/some/folder
+├── hillipop
+│   ├── data
+│   └── foregrounds
+└── lollipop
+    ├── clcov_lolEB_NPIPE.fits
+    ├── cl_lolEB_NPIPE.dat
+    └── fiducial_lolEB_planck2018_tensor_lensedCls.dat
 
 #### "CMB.ACT.ACTPol_DR4"
 
 *Python modules*:
 - `pyactlike`, can be install via:
-```
+```bash
 # Commands to be typed in a terminal anywhere on your machine:
 git clone https://github.com/ACTCollaboration/pyactlike.git
 cd pyactlike
@@ -98,7 +117,7 @@ rm -rf pyactlike      # cleanup
 - `pandas`, can be installed via `pip install pandas`
 
 *Datasets*:
-```
+```bash
 # Commands to be typed in the main ECLAIR folder:
 # For BK15
 wget http://bicepkeck.org/BK15_datarelease/BK15_cosmomc.tgz
@@ -115,7 +134,7 @@ rm -rf BK18_cosmomc BK18_cosmomc.tgz
 #### "CMB.SPT.SPT3G_2020"
 
 *Datasets*:
-```
+```bash
 # Commands to be typed in the main ECLAIR folder:
 wget https://pole.uchicago.edu/public/data/dutcher21/SPT3G_2018_EETE_likelihood.tar.gz
 tar -xf SPT3G_2018_EETE_likelihood.tar.gz
