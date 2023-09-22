@@ -81,7 +81,7 @@ Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/prod
 
 *Datasets*:
 
-Requires downloading the PR4 Planck datasets, all available at **[TO BE ADDED for v4.2]**. **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder (which should contain the `hillipop/data`, `lollipop/data`, etc, folders).
+Requires downloading the PR4 Planck datasets, all available at [the following link](https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/) (get the files ending in `v4.2`). **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder (which should contain the `hillipop/data`, `lollipop/data`, etc, folders).
 
 #### "CMB.ACT.ACTPol_DR4"
 
