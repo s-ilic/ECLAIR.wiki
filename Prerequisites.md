@@ -26,7 +26,7 @@ cd class_public
 make
 ```
 
-Note that **ECLAIR is compatible with any variant or modified version of CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file (you can modify the name of the CLASS Python wrapper by editing its setup.py file before compiling).
+Note that **ECLAIR is compatible with any variant or modified version of CLASS**, as long as the name of the corresponding Python wrapper is correctly passed to the `which_class` option in the ECLAIR `.ini` file (Tip: you can modify the name of the CLASS Python wrapper by editing its setup.py file before compiling).
 
 ## Likelihood-related prerequisites
 
