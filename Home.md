@@ -1,4 +1,16 @@
-Welcome to the ECLAIR wiki!
+# Welcome to the ECLAIR wiki!
+
+## For those in a hurry...
+
+```bash
+git clone https://github.com/s-ilic/ECLAIR.git             # Download the code
+pip install numpy scipy matplotlib getdist emcee zeus-mcmc # Install required packages
+pip install mpi4py schwimmbad                              # Install in case you want to use MPI
+git clone https://github.com/lesgourg/class_public.git     # Install CLASS if you don't have it
+cd class_public                                            #
+make                                                       #
+```
+
 
 ## Description of the code
 
