@@ -3,13 +3,13 @@
 The ECLAIR suite is written in Python and thus requires a working Python 3 installation. The code also requires a small number of additional Python modules, namely:
 - `numpy` (for general-purpose array manipulation)
 - `scipy` (for some specific calculations)
-- `matplotlib` (for the plotting scripts)
+- `matplotlib` and `corner` (for the plotting scripts)
 - `getdist` (for converting ECLAIR chains to the getdist format)
 - `emcee` and/or `zeus` (for MCMC sampling)
 
 All those packages can be installed with a simple `pip` ([the Python package installer](https://pip.pypa.io/en/stable/)) command:
 ```bash
-pip install numpy scipy matplotlib getdist emcee zeus-mcmc
+pip install numpy scipy matplotlib corner getdist emcee zeus-mcmc
 ```
 
 Optionally, if you wish to **parallelize ECLAIR runs via MPI**, you also need to install the `mpi4py` and `schwimmbad` modules, which can be done with: 
