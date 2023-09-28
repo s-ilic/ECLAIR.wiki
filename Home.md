@@ -3,15 +3,15 @@
 ## For those in a hurry...
 
 ```bash
-pip install numpy scipy matplotlib getdist emcee zeus-mcmc # Install required packages
-pip install mpi4py schwimmbad                              # Also those if you want to use MPI
+pip install numpy scipy matplotlib corner getdist emcee zeus-mcmc # Install required packages
+pip install mpi4py schwimmbad                                     # Also those if you want to use MPI
 
-git clone https://github.com/lesgourg/class_public.git     # Download CLASS 
-cd class_public && make && cd ..                           # and install if you don't have it
+git clone https://github.com/lesgourg/class_public.git            # Download CLASS 
+cd class_public && make && cd ..                                  # and install if you don't have it
 
-git clone https://github.com/s-ilic/ECLAIR.git             # Download the ECLAIR code and
-cd ECLAIR                                                  # do a quick run to test if it works
-python ECLAIR_mcmc.py inputs/example_short.ini             # properly
+git clone https://github.com/s-ilic/ECLAIR.git                    # Download the ECLAIR code and
+cd ECLAIR                                                         # do a quick run to test if it works
+python ECLAIR_mcmc.py inputs/example_short.ini                    # properly
 ```
 
 
