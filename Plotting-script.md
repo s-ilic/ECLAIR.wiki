@@ -21,7 +21,7 @@ One may not be interested in plotting all the parameters of the MCMC, especially
                         If 0 <= N < 1, float(N) is the fraction of burned-in steps
                         > Default: 0 (no burn-in)
 ```
-This option allows the user to apply some "burn-in" to the chain, i.e. to remove a fraction (or a specific number) of samples from the beginning of the chain. This is done in order to remove the initial phase of the MCMC before the chain has converged to a [typical set](https://en.wikipedia.org/wiki/Typical_set) of the posterior.
+This option allows the user to apply some "burn-in" to the chain, i.e. to remove a fraction (or a specific number) of samples from the beginning of the chain. This is done in order to remove the initial phase of the MCMC before the chain has converged to the [typical set](https://en.wikipedia.org/wiki/Typical_set) of the posterior.
 
 #
 
@@ -29,7 +29,7 @@ This option allows the user to apply some "burn-in" to the chain, i.e. to remove
   -t N, --thin N        Thin the chains so as to keep only every int(N)th step.
                         > Default: 1 (no thinning)
 ```
-This option allows the user to perform some "thinning" in the chain, i.e. to every Nth sample from the chain. This is usually done in order to reduce the correlation between samples and keep only samples as independent from each other as possible for the final analysis.
+This option allows the user to perform some "thinning" in the chain, i.e. to keep only every Nth sample from the chain. This is usually done in order to reduce the correlation between samples and keep only samples as independent from each other as possible for the final analysis.
 
 #
 
