@@ -86,7 +86,7 @@ $ tree -L 1 $PLANCK_PR2_DATA # or tree -L 1 $PLANCK_PR3_DATA
 
 *Datasets*:
 
-Requires downloading the PR4 Planck datasets, all available at [the following link](https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/) (get the files ending in `v4.2`). **You will also need to create an environment variable** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder. This folder should have the following structure:
+Requires downloading the PR4 Planck datasets. The non-lensing ones are all available at [the following link](https://portal.nersc.gov/cfs/cmb/planck2020/likelihoods/) (get the files ending in `v4.2`). You can/should extract all lollipop datasets you wish to use in a single `lollipop` folder, and all hillipop datasets in a single `hillipop` folder. **You will also need to create an environment variable** (to be added e.g. to your `.bashrc` file) named `PLANCK_PR4_DATA`, pointing to the PR4 data folder. This folder should have the following structure:
 ```bash
 $ tree -L 2 $PLANCK_PR4_DATA
 /path/to/some/folder
@@ -97,6 +97,12 @@ $ tree -L 2 $PLANCK_PR4_DATA
     ├── clcov_lolEB_NPIPE.fits
     ├── cl_lolEB_NPIPE.dat
     └── fiducial_lolEB_planck2018_tensor_lensedCls.dat
+```
+For the lensing likelihoods, assuming you already created the `PLANCK_PR4_DATA` environment variable (and associated folder), type the following commands in a terminal anywhere on your machine: 
+```bash
+git clone https://github.com/carronj/planck_PR4_lensing.git
+mv planck_PR4_lensing/planckpr4lensing/data_pr4 $PLANCK_PR4_DATA/lensing
+rm -rf planck_PR4_lensing      # cleanup
 ```
 
 #### "CMB.ACT.ACTPol_DR4"
