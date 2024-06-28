@@ -118,6 +118,20 @@ cd ..
 rm -rf pyactlike      # cleanup
 ```
 
+#### "CMB.ACT.DR6_lensing"
+
+*Python modules*:
+- `act_dr6_lenslike`, can be installed via `pip install act_dr6_lenslike`
+
+*Datasets*:
+```bash
+# Commands to be typed in the main ECLAIR folder:
+wget https://lambda.gsfc.nasa.gov/data/suborbital/ACT/ACT_dr6/likelihood/data/ACT_dr6_likelihood_v1.2.tgz
+tar -zxvf ACT_dr6_likelihood_v1.2.tgz
+mv v1.2 likelihoods/CMB/ACT/DR6_lensing/data
+rm ACT_dr6_likelihood_v1.2.tgz
+```
+
 #### "CMB.BK.BK15" and "CMB.BK.BK18" 
 
 *Python modules*:
