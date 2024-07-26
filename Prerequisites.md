@@ -58,6 +58,26 @@ sed -i -e 's/biascor//g' likelihoods/BG/SN/Pantheon/lcparam_full_long.txt
 # Note that the last line aims at correcting a slight mistake in the main Pantheon data file (removes one unnecessary column titles).
 ```
 
+#### "BG.SN.PantheonPlus"
+
+*Datasets*:
+```bash
+# Commands to be typed in the main ECLAIR folder:
+wget https://github.com/PantheonPlusSH0ES/DataRelease/raw/main/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES.dat -O likelihoods/BG/SN/PantheonPlus/Pantheon+SH0ES.dat
+wget https://github.com/PantheonPlusSH0ES/DataRelease/raw/main/Pantheon+_Data/4_DISTANCES_AND_COVAR/Pantheon+SH0ES_STAT+SYS.cov -O likelihoods/BG/SN/PantheonPlus/Pantheon+SH0ES_STAT+SYS.cov
+```
+
+#### "BG.SN.DESY5"
+
+*Datasets*:
+```bash
+# Commands to be typed in the main ECLAIR folder:
+wget https://github.com/des-science/DES-SN5YR/raw/main/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv -O likelihoods/BG/SN/DESY5/DES-SN5YR_HD.csv
+wget https://github.com/des-science/DES-SN5YR/raw/main/4_DISTANCES_COVMAT/STAT+SYS.txt.gz
+gzip -d STAT+SYS.txt.gz
+mv STAT+SYS.txt likelihoods/BG/SN/DESY5/covsys_000.txt
+```
+
 ### 2) Cosmic microwave background measurements
 
 #### "CMB.Planck.PR2" and "CMB.Planck.PR3" 
