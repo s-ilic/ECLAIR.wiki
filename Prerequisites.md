@@ -152,6 +152,21 @@ mv v1.2 likelihoods/CMB/ACT/DR6_lensing/data
 rm ACT_dr6_likelihood_v1.2.tgz
 ```
 
+#### "CMB.ACT.DR6_lite"
+
+*Python modules*:
+- `sacc`, can be installed via `pip install sacc`
+
+*Datasets*:
+```bash
+# Commands to be typed in the main ECLAIR folder:
+wget https://lambda.gsfc.nasa.gov/data/act/pspipe/sacc_files/dr6_data_cmbonly.tar.gz
+tar -xvf dr6_data_cmbonly.tar.gz
+mkdir ./likelihoods/CMB/ACT/DR6_lite/data
+mv v1.0/dr6_data_cmbonly.fits ./likelihoods/CMB/ACT/DR6_lite/data/.
+rm -rf v1.0 dr6_data_cmbonly.tar.gz
+```
+
 #### "CMB.BK.BK15" and "CMB.BK.BK18" 
 
 *Python modules*:
