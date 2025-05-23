@@ -1,6 +1,6 @@
 ## Main code
 
-The ECLAIR suite is written in Python and thus requires a working Python 3 installation. The code also requires a small number of additional Python modules, namely:
+The ECLAIR suite is written in Python and requires a working installation of Python 3.6 or later. The code also requires a small number of additional Python modules, namely:
 - `numpy` (for general-purpose array manipulation)
 - `scipy` (for some specific calculations)
 - `matplotlib` and `corner` (for the plotting scripts)
