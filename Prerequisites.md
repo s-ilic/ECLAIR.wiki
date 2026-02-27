@@ -197,3 +197,10 @@ tar -xf SPT3G_2018_EETE_likelihood.tar.gz
 mv SPT3G_2018_EETE_likelihood/data/SPT3G_Y1_EETE likelihoods/CMB/SPT/SPT3G_2020/data
 rm -rf SPT3G_2018_EETE_likelihood SPT3G_2018_EETE_likelihood.tar.gz 
 ```
+
+#### "CMB.SPT.SPT3G_DR1_TnE" and "CMB.SPT.SPT3G_DR1_TnE_lite"
+
+*Python modules*:
+- `candl`, can be installed via `pip install candl-like`
+
+
