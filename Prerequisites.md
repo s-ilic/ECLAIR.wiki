@@ -84,8 +84,7 @@ mv STAT+SYS.txt likelihoods/BG/SN/DESY5/covsys_000.txt
 ```bash
 # Commands to be typed in the main ECLAIR folder:
 wget https://github.com/des-science/DES-SN5YR/raw/refs/heads/main/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv -O likelihoods/BG/SN/DES_Dovekie/DES-Dovekie_HD.csv
-wget https://github.com/des-science/DES-SN5YR/raw/refs/heads/main/4_DISTANCES_COVMAT/STAT+SYS.npz
-mv STAT+SYS.npz likelihoods/BG/SN/DES_Dovekie/.
+wget https://github.com/des-science/DES-SN5YR/raw/refs/heads/main/4_DISTANCES_COVMAT/STAT+SYS.npz -O likelihoods/BG/SN/DES_Dovekie/STAT+SYS.npz
 ```
 
 ### 2) Cosmic microwave background measurements
