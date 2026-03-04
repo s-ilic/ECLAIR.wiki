@@ -72,8 +72,8 @@ wget https://github.com/PantheonPlusSH0ES/DataRelease/raw/main/Pantheon+_Data/4_
 *Datasets*:
 ```bash
 # Commands to be typed in the main ECLAIR folder:
-wget https://github.com/des-science/DES-SN5YR/raw/main/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv -O likelihoods/BG/SN/DESY5/DES-SN5YR_HD.csv
-wget https://github.com/des-science/DES-SN5YR/raw/main/4_DISTANCES_COVMAT/STAT+SYS.txt.gz
+wget https://github.com/des-science/DES-SN5YR/raw/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv -O likelihoods/BG/SN/DESY5/DES-SN5YR_HD.csv
+wget https://github.com/des-science/DES-SN5YR/raw/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/STAT+SYS.txt.gz
 gzip -d STAT+SYS.txt.gz
 mv STAT+SYS.txt likelihoods/BG/SN/DESY5/covsys_000.txt
 ```
