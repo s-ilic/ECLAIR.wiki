@@ -207,9 +207,15 @@ mv SPT3G_2018_EETE_likelihood/data/SPT3G_Y1_EETE likelihoods/CMB/SPT/SPT3G_2020/
 rm -rf SPT3G_2018_EETE_likelihood SPT3G_2018_EETE_likelihood.tar.gz 
 ```
 
-#### "CMB.SPT.SPT3G_DR1_TnE" and "CMB.SPT.SPT3G_DR1_TnE_lite"
+#### "CMB.SPT.SPT3G_D1_TnE" and "CMB.SPT.SPT3G_D1_TnE_lite"
 
 *Python modules*:
 - `candl`, can be installed via `pip install candl-like`
 
-
+*Datasets*:
+```bash
+# Commands to be typed wherever you want the data to be stored:
+git clone https://github.com/SouthPoleTelescope/spt_candl_data.git
+cd spt_candl_data
+pip install .
+```
