@@ -95,6 +95,8 @@ wget https://github.com/des-science/DES-SN5YR/raw/refs/heads/main/4_DISTANCES_CO
 
 Requires the installation of the latest official Planck likelihood code ([direct download link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Code-v3.0_R3.10.tar.gz)). Please refer to the Readme file enclosed within that archive for detailed instructions. After a successful installation, the command `python -c "import clik"` should not yield any error.
 
+Note that the `CMB.Planck.PR3.lowTT_clipy` does *not* need the above code and works instead with the `clipy` Python module, which can be installed via `pip install clipy-like`.
+
 *Datasets*:
 
 Requires downloading the PR2 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R2.00.tar.gz)) or/and PR3 ([direct link](http://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz)) Planck datasets, all available at the [Planck legacy archive](http://pla.esac.esa.int/pla/#cosmology). **You will also need to create two environment variables** (adding them e.g. to your `.bashrc` file) named `PLANCK_PR2_DATA` or/and `PLANCK_PR3_DATA`, pointing respectively to the PR2 and PR3 data folders. Those folders should have the following structure:
